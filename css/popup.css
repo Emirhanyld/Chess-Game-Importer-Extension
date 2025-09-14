@@ -1,0 +1,115 @@
+body {
+  width: 330px;
+}
+
+.toggle {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  position: relative;
+  top: 10px;
+  cursor: pointer;
+  height: 34px;
+  width: 130px;
+  margin-left: 10px;
+  background-image: -o-linear-gradient(
+    135deg,
+    #4d4855 0%,
+    #121212 50%,
+    #413a90 100%
+  );
+  background-image: linear-gradient(
+    135deg,
+    #222222 50%,
+    #413a90 50%,
+    #89befe 100%
+  );
+  -webkit-transition: background-position 0.5s ease-out;
+  -o-transition: background-position 0.5s ease-out;
+  transition: background-position 0.5s ease-out;
+  background-size: 190% 100%;
+}
+.toggle:before {
+  font-size: 1em;
+  content: "OFF";
+  position: absolute;
+  width: 60px;
+  height: 24px;
+  background-color: #2d2936;
+  color: #a0a0a0;
+  top: 5px;
+  left: 6px;
+  -webkit-transition: 0.3s;
+  -o-transition: 0.3s;
+  transition: 0.3s;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.toggle:checked {
+  background-position: 100% 0;
+}
+.toggle:checked:before {
+  content: "ON";
+  left: 4.1em;
+  color: #89befe;
+}
+
+.checkbox {
+  --s: 16px; /* adjust this to control the size*/
+
+  height: calc(var(--s) + var(--s) / 5);
+  width: auto; /* some browsers need this */
+  aspect-ratio: 2.25;
+  border-radius: var(--s);
+  margin: calc(var(--s) / 2);
+  display: inline-grid;
+  cursor: pointer;
+  background-color: #ff7a7a;
+  box-sizing: content-box;
+  overflow: hidden;
+  transition: 0.3s 0.1s;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+.checkbox:before {
+  content: "";
+  padding: calc(var(--s) / 10);
+  --_g: radial-gradient(
+    circle closest-side at calc(100% - var(--s) / 2) 50%,
+    #000 96%,
+    #0000
+  );
+  background: var(--_g) 0 / var(--_p, var(--s)) 100% no-repeat content-box,
+    var(--_g) var(--_p, 0) / var(--s) 100% no-repeat content-box, #fff;
+  mix-blend-mode: darken;
+  filter: blur(calc(var(--s) / 12)) contrast(11);
+  transition: 0.4s, background-position 0.4s,
+    padding
+      cubic-bezier(0, calc(var(--_i, -1) * 200), 1, calc(var(--_i, -1) * 200))
+      0.25s 0.1s;
+}
+.checkbox:checked {
+  background-color: #85ff7a;
+}
+.checkbox:checked:before {
+  --_p: 100%;
+}
+
+header {
+  text-align-last: justify;
+}
+
+footer {
+  padding: 0;
+}

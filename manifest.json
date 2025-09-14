@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Analyze Chess",
+  "description": "Analyze chess games",
+  "version": "1.0",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "action": {
+    "default_title": "Chess Game Importer",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["icon.svg"],
+      "matches": ["https://www.chess.com/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "js": ["scripts/content.js"],
+      "css": ["css/content.css"],
+      "matches": [
+        "https://www.chess.com/*"
+      ],
+      "all_frames": true
+    }
+  ],
+  "background": {
+    "service_worker": "scripts/background.js"
+  },
+  "host_permissions": [
+    "https://lichess.org/*",
+    "https://chess.wintrcat.uk/",
+    "https://www.chess.com/*"
+  ]
+}

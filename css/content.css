@@ -1,0 +1,27 @@
+#analyse-btn {
+    border: none;
+    text-decoration: none;
+    background-color: transparent;
+    padding: 4px 2px 0 2px;
+    width: 30px;
+    height: 30px;
+    max-width: 30px;
+    max-height: 30px;
+}
+
+.filter-color {
+    filter: invert(53%) sepia(0%) saturate(7482%) hue-rotate(153deg) brightness(107%) contrast(86%);
+}
+
+.filter-color:hover {
+    filter: invert(85%) sepia(5%) saturate(34%) hue-rotate(21deg) brightness(94%) contrast(85%);
+}
+
+.no-select {
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}

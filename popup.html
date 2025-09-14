@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Chess Game Importer</title>
+    <link rel="stylesheet" href="css/popup.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+  </head>
+
+  <body data-bs-theme="dark" class="m-3">
+    <header>
+      <h1 class="text-center" style="color: #56a3eb">
+        <img src="icon.svg" class="me-1" width="50" />Chess Game Importer
+      </h1>
+      <div class="d-inline-block">
+        <label for="site">Site</label>
+        <select name="site" id="site">
+          <option value="0">Lichess</option>
+          <option value="1">Wintrcat</option>
+          <option value="2">Chess.com</option>
+        </select>
+      </div>
+      <div class="d-inline-block">
+        <input id="enabled" type="checkbox" class="toggle" />
+      </div>
+    </header>
+
+    <div class="mt-3" id="lichess">
+      <div class="d-flex align-items-center">
+        <input type="checkbox" name="autoFlip" id="autoFlip" class="checkbox"/>
+        <label for="autoFlip">Auto flip when black</label>
+      </div>
+      <div class="d-flex align-items-center">
+        <input type="checkbox" name="request" id="request" class="checkbox"/>
+        <label for="request">Request computer analysis</label>
+      </div>
+    </div>
+
+    <div class="mt-3" id="wintrcat">
+      <div class="d-flex align-items-center">
+        <label for="depth" class="me-1">Depth:</label>
+        <input type="range" name="depth" id="depth" min="14" max="20" step="1" class="me-1"/>
+        <output></output>
+      </div>
+      <div class="d-flex align-items-center">
+        <input type="checkbox" name="sugArrows" id="sugArrows" class="checkbox"/>
+        <label for="sugArrows">Suggestion Arrows</label>
+      </div>
+    </div>
+
+    <footer>
+      <hr />
+      <a href="#">Github</a>
+    </footer>
+
+    <script src="scripts/popup.js"></script>
+    <script src="scripts/bootstrap.min.js"></script>
+  </body>
+</html>
